@@ -1,0 +1,129 @@
+{
+ "name": "Christopher J. Friedline, Ph.D.",
+ "roles": [
+  "Solution Consulting Leader",
+  "Technical Strategist",
+  "Scientist",
+  "Builder"
+ ],
+ "location": "Richmond, VA",
+ "github": "cfriedline",
+ "linkedin": "cfriedline",
+ "summary": "Solution Consulting leader who builds and scales global technical pre-sales teams and ties their work to revenue outcomes with data. PhD-trained scientist, hands-on AWS builder, and former IT director, advising enterprise and strategic customers in regulated, data-intensive industries. Fluent in MEDDICC as both practitioner and coach. I write the charters, onboarding, and playbooks that let a team win complex deals.",
+ "experience": [
+  {
+   "title": "Global Leader, Solution Consulting IT &amp; Data Science",
+   "org": "Benchling",
+   "loc": "",
+   "dates": "4/2025–present",
+   "bullets": [
+    "Lead a global team of solution consultants who partner with account executives on <strong>enterprise and strategic-segment</strong> deals, focused on the largest and most complex biopharma customers; <strong>more than doubled the team</strong> in about a year, owning hiring end to end (sourcing, selling, and closing candidates) and redesigning key interview stages for the role. Won a company-wide “Recruit and Develop the Best” Leadership Principle award (2026).",
+    "Own the technical track of those deals, alongside R&amp;D and Business Value solution consultants, with customer CIO, architecture, data and AI, and security leaders, on two mandates: define the platform's place in the customer's <strong>future-state architecture</strong> (identity, network, residency, validation, integration), and make it central to their <strong>scientific data strategy</strong>, creating outcomes that benefit both IT and the business.",
+    "Wrote the team's charter (mission, goals, decision rights, success metrics), onboarding materials from scratch (handbook, technical field guide, 100-day mentorship), recorded field enablement on when to bring the team in, and a <strong>stage-by-stage involvement playbook</strong> that embeds <strong>MEDDICC</strong> discipline (technical success criteria, champions, risk).",
+    "Moved from player-coach to full-time leader through deliberate delegation.",
+    "<strong>Scaled Product beta motions</strong>: set priorities with Product, assigned clear ownership, and delegated customer beta engagements across the team; set up a regular cadence for consolidating the field's product gaps for Product.",
+    "Authored the role charter and coverage model for a new <strong>EMEA Field CTO</strong> position with senior leadership and ran the global rollout.",
+    "Partner with Sales on headcount and coverage and with Security on customer security triage; run evidence-based review and calibration cycles. <strong>Put the tracking system in place</strong> (planned versus requested work) for data-driven prioritization and a more proactive team.",
+    "<strong>Internal writing and enablement:</strong> wrote the position paper on selling AI readiness to IT and dry-lab buyers (structured data as the foundation, messaging, proof points, discovery questions) and delivered the go-to-market enablement session “Telling the AI Data Story.”",
+    "<strong>Original research for the field:</strong> built a custom agent harness and benchmark, “Data Quality as an AI Force Multiplier,” to show skeptical solution consultants that AI depends on structured data. Structured data reached <strong>95–100% accuracy in about 3 tool calls</strong> versus 50–95% in 18–37 for raw files, validated against the <span class=\"tech\">Claude Agent SDK</span>.",
+    "<strong>External speaking and workshops:</strong> spoke at industry conferences and company-hosted customer events, including <strong>Lab of the Future</strong> (2026), “From Strategy to Impact: Building Data Foundations That Accelerate Your Pipeline”; recorded webinars and designed <strong>technical customer workshops on developer tooling and AI</strong>.",
+    "Lead <strong>AI enablement</strong> for the team: a <span class=\"tech\">Claude</span> plugin marketplace (about 27 plugins), a dozen <span class=\"tech\">MCP</span> servers, AI-assisted writing and review workflows, and a guide to building an AI-assisted knowledge system for pre-sales."
+   ]
+  },
+  {
+   "title": "Technical Solutions Consultant",
+   "org": "Benchling",
+   "loc": "",
+   "dates": "11/2021–4/2025",
+   "bullets": [
+    "Technical lead on enterprise pre-sales; earned credibility with scientific, IT, and software stakeholders and applied <strong>MEDDICC</strong> hands-on: defined success criteria, built champions, shaped evaluation plans, managed timeline risk, and pushed back constructively on deal strategy.",
+    "Led customer security and architecture reviews covering secure SDLC and threat modeling, resiliency (multi-region DR), and regulatory compliance (<span class=\"tech\">21 CFR Part 11</span>).",
+    "Built reference architectures and integrations: <span class=\"tech\">AWS CDK</span> (Python) serverless event pipelines (<span class=\"tech\">Docker Lambda</span>, <span class=\"tech\">SQS</span> with dead-letter queues, webhook signature verification) packaged as reusable templates; <span class=\"tech\">OAuth2</span> delegated-auth and permissions-audit tools.",
+    "Partnered with Product on customer <strong>beta motions</strong> and pre-launch feedback for new platform capabilities.",
+    "Won a company-wide <strong>“Innovator”</strong> Leadership Principle award (2023)."
+   ]
+  },
+  {
+   "title": "Scientific Consultant",
+   "org": "Diamond Age Data Science",
+   "loc": "Richmond, VA",
+   "dates": "5/2018–11/2021",
+   "bullets": [
+    "Lead consultant for therapeutics and diagnostics clients; set priorities with clinical and executive leadership and coordinated other consultants and subcontractors.",
+    "Supported <strong>pre-sales and business development</strong>; designed end-to-end <span class=\"tech\">AWS</span> infrastructure and pipelines for high-throughput sequence analysis (WGS/WES, RNA-Seq, single-cell, population genetics).",
+    "Ran IT architecture and policy for the firm, including 25+ federated client <span class=\"tech\">AWS</span> accounts with centralized Google and <span class=\"tech\">AWS SSO</span> access."
+   ]
+  },
+  {
+   "title": "Director of Bioinformatics and Information Technology",
+   "org": "Granger Genetics, LLC",
+   "loc": "Richmond, VA",
+   "dates": "11/2016–4/2018",
+   "bullets": [
+    "Senior scientific and technology lead in a CLIA-regulated clinical laboratory; <strong>managed multiple departments</strong>: systems, desktop support, software development, databases, and bioinformatics.",
+    "Architected the flagship <strong>microbiome</strong> diagnostic (50+ microbial species, 90+ resistance genes) and delivered it to clients.",
+    "Rebuilt the <span class=\"tech\">Linux</span> HPC cluster, network, firewall, and VPN; renegotiated vendor contracts to save about <strong>$1,000/month</strong>; introduced <span class=\"tech\">git</span> and trained staff."
+   ]
+  },
+  {
+   "title": "Research and Teaching",
+   "org": "Virginia Commonwealth University &amp; Randolph-Macon College",
+   "loc": "Richmond, VA",
+   "dates": "2013–2016",
+   "bullets": [
+    "<strong>NSF Postdoctoral Research Fellow</strong> (principal investigator, <strong>$216K</strong>), then Postdoctoral Research Fellow on a multi-university NSF project; built genome-scale sequencing pipelines (billions of reads); mentored students; adjunct professor of evolution."
+   ]
+  },
+  {
+   "title": "IT Systems Manager, Senior Network Analyst, Senior Systems Administrator",
+   "org": "Infralogics, VCU Health System, Circuit City, Infineon, Bentley Systems",
+   "loc": "",
+   "dates": "1999–2007",
+   "bullets": []
+  }
+ ],
+ "education": [
+  {
+   "title": "Ph.D., Integrative Life Sciences (Molecular Evolution)",
+   "detail": "Virginia Commonwealth University",
+   "dates": "2013"
+  },
+  {
+   "title": "M.S., Bioinformatics",
+   "detail": "Virginia Commonwealth University",
+   "dates": "2008"
+  },
+  {
+   "title": "B.A., Biology",
+   "detail": "Gettysburg College",
+   "dates": "1999"
+  }
+ ],
+ "other": [
+  {
+   "title": "AWS Certified Cloud Practitioner",
+   "detail": "",
+   "dates": ""
+  },
+  {
+   "title": "Microsoft Certified Systems Engineer",
+   "detail": "Windows 2000, Windows 2003; MCSA",
+   "dates": ""
+  },
+  {
+   "title": "Instructor",
+   "detail": "Software Carpentry / Data Carpentry",
+   "dates": "2014–2018"
+  },
+  {
+   "title": "Reviewer",
+   "detail": "PLOS ONE, Molecular Phylogenetics and Evolution",
+   "dates": "2014–2016"
+  },
+  {
+   "title": "Publications",
+   "detail": "<a href=\"http://bit.ly/friedline_pubs\">Google Scholar: bit.ly/friedline_pubs</a>",
+   "dates": ""
+  }
+ ]
+}
