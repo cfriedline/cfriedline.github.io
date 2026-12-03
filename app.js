@@ -36,20 +36,6 @@
   }), { rootMargin: "0px 0px -8% 0px" });
   document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
-  // long roles: show the first few bullets, expand on demand
-  const SHOW = 4;
-  document.querySelectorAll(".role").forEach(role => {
-    const lis = [...role.querySelectorAll(".role__bullets li")];
-    if (lis.length <= SHOW + 1) return;
-    lis.slice(SHOW).forEach((li, k) => { li.classList.add("is-extra"); li.style.setProperty("--k", k); });
-    const b = document.createElement("button");
-    b.className = "more"; b.type = "button";
-    const label = () => b.textContent = role.classList.contains("is-open") ? "Show less" : `Show ${lis.length - SHOW} more`;
-    label();
-    b.addEventListener("click", () => { role.classList.toggle("is-open"); label(); });
-    role.querySelector(".role__bullets").after(b);
-  });
-
   // scroll progress, timeline fill, cursor glow, active nav
   const tl = document.querySelector(".timeline");
   const roles = [...document.querySelectorAll(".role")];
@@ -75,50 +61,16 @@
     root.style.setProperty("--my", e.clientY + "px");
   }, { passive: true });
 
-  // skill filter: highlight the bullets where a skill shows up
-  const bar = document.querySelector(".filterbar");
-  const exp = document.querySelector("#experience");
-  const chips = [...document.querySelectorAll(".chip")];
-  const lis = [...document.querySelectorAll(".role__bullets li")];
-  lis.forEach(li => li.dataset.html = li.innerHTML);
-  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const clear = () => {
-    exp.classList.remove("filtering"); bar.hidden = true;
-    chips.forEach(c => c.setAttribute("aria-pressed", "false"));
-    lis.forEach(li => { li.classList.remove("is-match"); li.innerHTML = li.dataset.html; });
-    roles.forEach(r => r.classList.remove("has-match"));
-  };
-  const markText = (el, re) => {
-    const t = new RegExp(re.source, "i");
-    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-    const nodes = []; while (walk.nextNode()) nodes.push(walk.currentNode);
-    nodes.forEach(n => {
-      if (!t.test(n.data)) return;
-      const span = document.createElement("span");
-      span.innerHTML = n.data.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]))
-        .replace(re, m => `<mark>${m}</mark>`);
-      n.replaceWith(...span.childNodes);
-    });
-  };
+  // tag filter: dim roles without the tag
+  const chips = [...document.querySelectorAll(".filters .chip")];
   chips.forEach(c => c.addEventListener("click", () => {
-    const on = c.getAttribute("aria-pressed") === "true";
-    clear();
-    if (on) return;
-    c.setAttribute("aria-pressed", "true");
-    const re = new RegExp(c.dataset.q.split("|").map(esc).join("|"), "gi");
-    lis.forEach(li => {
-      if (new RegExp(re.source, "i").test(li.textContent)) {
-        li.classList.add("is-match");
-        li.closest(".role").classList.add("has-match");
-        markText(li, re);
-      }
+    const tag = c.dataset.tag;
+    chips.forEach(x => x.setAttribute("aria-pressed", String(x === c)));
+    roles.forEach(r => {
+      const has = !tag || r.dataset.tags.split(" ").includes(tag);
+      r.classList.toggle("is-dim", !has);
+      r.querySelectorAll(".role__tags li").forEach(li =>
+        li.classList.toggle("is-on", !!tag && li.textContent.toLowerCase().replace(/[^a-z0-9]+/g, "-") === tag));
     });
-    bar.querySelector(".filterbar__q").textContent = c.textContent;
-    bar.hidden = false;
-    exp.classList.add("filtering");
-    const first = document.querySelector(".role.has-match");
-    (first || exp).scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
   }));
-  bar.querySelector(".filterbar__clear").addEventListener("click", clear);
-  addEventListener("keydown", e => { if (e.key === "Escape") clear(); });
 })();
